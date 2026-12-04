@@ -2,7 +2,11 @@
 
 A class-based, layered SystemVerilog testbench (generator → driver → monitor → scoreboard, connected with mailboxes) that verifies a gate-level half adder.
 
-
+Quick description on the files/Languages I have used here:
+SystemVerilog: Used for both the half adder design and the layered testbench. The testbench needs classes, randomization, mailboxes and interfaces, which plain Verilog doesn't have.
+Makefile: Runs the compile and simulate steps with one command. It has targets for VCS, Questa and Xcelium.
+files.f: A list of the source files for the simulator to read. It keeps them compiling in the right order.
+Markdown (README.md): explained the testbench structure and how to run it.
 
 ## Architecture
 
